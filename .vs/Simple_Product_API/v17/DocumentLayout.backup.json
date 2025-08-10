@@ -1,0 +1,244 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Web API Projects\\Simple_Product_API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7E81FDA7-0A60-4768-AC53-D87DC47D08E6}|Simple_Product_API\\Simple_Product_API.csproj|d:\\web api projects\\simple_product_api\\simple_product_api\\services\\base\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E81FDA7-0A60-4768-AC53-D87DC47D08E6}|Simple_Product_API\\Simple_Product_API.csproj|solutionrelative:simple_product_api\\services\\base\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E81FDA7-0A60-4768-AC53-D87DC47D08E6}|Simple_Product_API\\Simple_Product_API.csproj|d:\\web api projects\\simple_product_api\\simple_product_api\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E81FDA7-0A60-4768-AC53-D87DC47D08E6}|Simple_Product_API\\Simple_Product_API.csproj|solutionrelative:simple_product_api\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E81FDA7-0A60-4768-AC53-D87DC47D08E6}|Simple_Product_API\\Simple_Product_API.csproj|d:\\web api projects\\simple_product_api\\simple_product_api\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E81FDA7-0A60-4768-AC53-D87DC47D08E6}|Simple_Product_API\\Simple_Product_API.csproj|solutionrelative:simple_product_api\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E81FDA7-0A60-4768-AC53-D87DC47D08E6}|Simple_Product_API\\Simple_Product_API.csproj|d:\\web api projects\\simple_product_api\\simple_product_api\\repository\\mainrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E81FDA7-0A60-4768-AC53-D87DC47D08E6}|Simple_Product_API\\Simple_Product_API.csproj|solutionrelative:simple_product_api\\repository\\mainrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E81FDA7-0A60-4768-AC53-D87DC47D08E6}|Simple_Product_API\\Simple_Product_API.csproj|d:\\web api projects\\simple_product_api\\simple_product_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E81FDA7-0A60-4768-AC53-D87DC47D08E6}|Simple_Product_API\\Simple_Product_API.csproj|solutionrelative:simple_product_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E81FDA7-0A60-4768-AC53-D87DC47D08E6}|Simple_Product_API\\Simple_Product_API.csproj|d:\\web api projects\\simple_product_api\\simple_product_api\\repository\\base\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E81FDA7-0A60-4768-AC53-D87DC47D08E6}|Simple_Product_API\\Simple_Product_API.csproj|solutionrelative:simple_product_api\\repository\\base\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E81FDA7-0A60-4768-AC53-D87DC47D08E6}|Simple_Product_API\\Simple_Product_API.csproj|d:\\web api projects\\simple_product_api\\simple_product_api\\repository\\base\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E81FDA7-0A60-4768-AC53-D87DC47D08E6}|Simple_Product_API\\Simple_Product_API.csproj|solutionrelative:simple_product_api\\repository\\base\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E81FDA7-0A60-4768-AC53-D87DC47D08E6}|Simple_Product_API\\Simple_Product_API.csproj|d:\\web api projects\\simple_product_api\\simple_product_api\\repository\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E81FDA7-0A60-4768-AC53-D87DC47D08E6}|Simple_Product_API\\Simple_Product_API.csproj|solutionrelative:simple_product_api\\repository\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E81FDA7-0A60-4768-AC53-D87DC47D08E6}|Simple_Product_API\\Simple_Product_API.csproj|d:\\web api projects\\simple_product_api\\simple_product_api\\migrations\\20250810142550_int.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E81FDA7-0A60-4768-AC53-D87DC47D08E6}|Simple_Product_API\\Simple_Product_API.csproj|solutionrelative:simple_product_api\\migrations\\20250810142550_int.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E81FDA7-0A60-4768-AC53-D87DC47D08E6}|Simple_Product_API\\Simple_Product_API.csproj|d:\\web api projects\\simple_product_api\\simple_product_api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7E81FDA7-0A60-4768-AC53-D87DC47D08E6}|Simple_Product_API\\Simple_Product_API.csproj|solutionrelative:simple_product_api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E81FDA7-0A60-4768-AC53-D87DC47D08E6}|Simple_Product_API\\Simple_Product_API.csproj|d:\\web api projects\\simple_product_api\\simple_product_api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E81FDA7-0A60-4768-AC53-D87DC47D08E6}|Simple_Product_API\\Simple_Product_API.csproj|solutionrelative:simple_product_api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E81FDA7-0A60-4768-AC53-D87DC47D08E6}|Simple_Product_API\\Simple_Product_API.csproj|d:\\web api projects\\simple_product_api\\simple_product_api\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E81FDA7-0A60-4768-AC53-D87DC47D08E6}|Simple_Product_API\\Simple_Product_API.csproj|solutionrelative:simple_product_api\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "D:\\Web API Projects\\Simple_Product_API\\Simple_Product_API\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Simple_Product_API\\Controllers\\ProductController.cs",
+              "ToolTip": "D:\\Web API Projects\\Simple_Product_API\\Simple_Product_API\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Simple_Product_API\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwB0AAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T15:06:41.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "D:\\Web API Projects\\Simple_Product_API\\Simple_Product_API\\Repository\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "Simple_Product_API\\Repository\\UnitOfWork.cs",
+              "ToolTip": "D:\\Web API Projects\\Simple_Product_API\\Simple_Product_API\\Repository\\UnitOfWork.cs",
+              "RelativeToolTip": "Simple_Product_API\\Repository\\UnitOfWork.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAA9wC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T14:29:21.66Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "D:\\Web API Projects\\Simple_Product_API\\Simple_Product_API\\Repository\\Base\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "Simple_Product_API\\Repository\\Base\\IUnitOfWork.cs",
+              "ToolTip": "D:\\Web API Projects\\Simple_Product_API\\Simple_Product_API\\Repository\\Base\\IUnitOfWork.cs",
+              "RelativeToolTip": "Simple_Product_API\\Repository\\Base\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T14:29:06.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "D:\\Web API Projects\\Simple_Product_API\\Simple_Product_API\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "Simple_Product_API\\Services\\ProductService.cs",
+              "ToolTip": "D:\\Web API Projects\\Simple_Product_API\\Simple_Product_API\\Services\\ProductService.cs",
+              "RelativeToolTip": "Simple_Product_API\\Services\\ProductService.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowCUAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T14:28:39.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "D:\\Web API Projects\\Simple_Product_API\\Simple_Product_API\\Services\\Base\\IProductService.cs",
+              "RelativeDocumentMoniker": "Simple_Product_API\\Services\\Base\\IProductService.cs",
+              "ToolTip": "D:\\Web API Projects\\Simple_Product_API\\Simple_Product_API\\Services\\Base\\IProductService.cs",
+              "RelativeToolTip": "Simple_Product_API\\Services\\Base\\IProductService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T14:28:22.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainRepository.cs",
+              "DocumentMoniker": "D:\\Web API Projects\\Simple_Product_API\\Simple_Product_API\\Repository\\MainRepository.cs",
+              "RelativeDocumentMoniker": "Simple_Product_API\\Repository\\MainRepository.cs",
+              "ToolTip": "D:\\Web API Projects\\Simple_Product_API\\Simple_Product_API\\Repository\\MainRepository.cs",
+              "RelativeToolTip": "Simple_Product_API\\Repository\\MainRepository.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBcAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T14:28:01.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "D:\\Web API Projects\\Simple_Product_API\\Simple_Product_API\\Repository\\Base\\IRepository.cs",
+              "RelativeDocumentMoniker": "Simple_Product_API\\Repository\\Base\\IRepository.cs",
+              "ToolTip": "D:\\Web API Projects\\Simple_Product_API\\Simple_Product_API\\Repository\\Base\\IRepository.cs",
+              "RelativeToolTip": "Simple_Product_API\\Repository\\Base\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T14:27:40.958Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Web API Projects\\Simple_Product_API\\Simple_Product_API\\Program.cs",
+              "RelativeDocumentMoniker": "Simple_Product_API\\Program.cs",
+              "ToolTip": "D:\\Web API Projects\\Simple_Product_API\\Simple_Product_API\\Program.cs",
+              "RelativeToolTip": "Simple_Product_API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T14:20:38.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20250810142550_Int.cs",
+              "DocumentMoniker": "D:\\Web API Projects\\Simple_Product_API\\Simple_Product_API\\Migrations\\20250810142550_Int.cs",
+              "RelativeDocumentMoniker": "Simple_Product_API\\Migrations\\20250810142550_Int.cs",
+              "ToolTip": "D:\\Web API Projects\\Simple_Product_API\\Simple_Product_API\\Migrations\\20250810142550_Int.cs",
+              "RelativeToolTip": "Simple_Product_API\\Migrations\\20250810142550_Int.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T14:25:51.036Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Web API Projects\\Simple_Product_API\\Simple_Product_API\\appsettings.json",
+              "RelativeDocumentMoniker": "Simple_Product_API\\appsettings.json",
+              "ToolTip": "D:\\Web API Projects\\Simple_Product_API\\Simple_Product_API\\appsettings.json",
+              "RelativeToolTip": "Simple_Product_API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-10T14:24:06.65Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\Web API Projects\\Simple_Product_API\\Simple_Product_API\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Simple_Product_API\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\Web API Projects\\Simple_Product_API\\Simple_Product_API\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Simple_Product_API\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T14:18:52.399Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\Web API Projects\\Simple_Product_API\\Simple_Product_API\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Simple_Product_API\\Models\\Product.cs",
+              "ToolTip": "D:\\Web API Projects\\Simple_Product_API\\Simple_Product_API\\Models\\Product.cs",
+              "RelativeToolTip": "Simple_Product_API\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T14:17:24.253Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
