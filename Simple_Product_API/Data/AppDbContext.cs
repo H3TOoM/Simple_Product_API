@@ -10,5 +10,6 @@ namespace Simple_Product_API.Data
             
         
         DbSet<Product> Products { get; set; }
+        DbSet<Category> Categories { get; set; }
     }
 }

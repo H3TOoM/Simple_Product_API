@@ -1,4 +1,5 @@
-﻿namespace Simple_Product_API.Models
+﻿
+namespace Simple_Product_API.Models
 {
     public class Product
     {
@@ -7,5 +8,9 @@
         public string Description { get; set; }
 
         public double Price { get; set; }
+
+        public int CategoryId { get; set; }
+
+        public Category Category { get; set; }
     }
 }

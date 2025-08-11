@@ -1,5 +1,6 @@
 ﻿using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
+using Simple_Product_API.DTOs;
 using Simple_Product_API.Models;
 using Simple_Product_API.Services.Base;
 
@@ -24,11 +25,12 @@ namespace Simple_Product_API.Controllers
         }
 
 
+       
         [HttpGet("{id}")]
         public async Task<IActionResult> GetProductByIdAsync(int id)
         {
-            var product =await _productService.GetProductByIdAsync(id);
-            if(product == null) 
+            var product = await _productService.GetProductByIdAsync(id);
+            if (product == null)
                 return NotFound();
 
 
@@ -37,16 +39,16 @@ namespace Simple_Product_API.Controllers
 
 
         [HttpPost]
-        public async Task<IActionResult> CreateProductAsync(Product product)
+        public async Task<IActionResult> CreateProductAsync(ProductDto dto)
         {
-            await _productService.CreateProductAsync(product);
+            var product = await _productService.CreateProductAsync(dto);
             return Ok(product);
         }
 
         [HttpPut]
-        public async Task<IActionResult> UpdateProductAsync(int id , Product product)
+        public async Task<IActionResult> UpdateProductAsync(int id, ProductDto dto)
         {
-            await _productService.UpdateProductAsync(id, product);
+            var product = await _productService.UpdateProductAsync(id, dto);
             return Ok(product);
         }
 

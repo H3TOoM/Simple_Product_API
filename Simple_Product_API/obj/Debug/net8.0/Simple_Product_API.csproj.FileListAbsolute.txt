@@ -144,3 +144,4 @@ D:\Web API Projects\Simple_Product_API\Simple_Product_API\obj\Debug\net8.0\refin
 D:\Web API Projects\Simple_Product_API\Simple_Product_API\obj\Debug\net8.0\Simple_Product_API.pdb
 D:\Web API Projects\Simple_Product_API\Simple_Product_API\obj\Debug\net8.0\Simple_Product_API.genruntimeconfig.cache
 D:\Web API Projects\Simple_Product_API\Simple_Product_API\obj\Debug\net8.0\ref\Simple_Product_API.dll
+D:\Web API Projects\Simple_Product_API\Simple_Product_API\obj\Debug\net8.0\Simple_Product_API.sourcelink.json

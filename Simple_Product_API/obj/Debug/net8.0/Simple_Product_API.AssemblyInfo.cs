@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Simple_Product_API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fcb0565332fb96c53c8e766dddc68a46ef67531e")]
 [assembly: System.Reflection.AssemblyProductAttribute("Simple_Product_API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Simple_Product_API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
